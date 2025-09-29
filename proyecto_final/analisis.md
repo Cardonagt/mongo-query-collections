@@ -1,6 +1,6 @@
 # Análisis del Caso Integrador - E-commerce Últimos 30 Días
 
-## Resumen Ejecutivo
+## Resumen
 Este análisis presenta la implementación de una colección basada en consultas para monitorear y analizar los pedidos de e-commerce de los últimos 30 días. La solución propuesta mejora significativamente la eficiencia operativa y proporciona insights valiosos para la toma de decisiones.
 
 ## Objetivos del Proyecto
@@ -209,6 +209,3 @@ La solución proporciona una base sólida para el crecimiento futuro y establece
 - Mejora de 60% en tiempo de respuesta de consultas
 - Incremento de 25% en detección temprana de problemas operativos
 - Ahorro estimado de 15-20 horas/semana en tareas de análisis manual
-
-
-
